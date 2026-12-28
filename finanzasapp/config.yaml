@@ -1,6 +1,6 @@
 name: FinanzasApp
 description: Finanzas personales de la familia
-version: "2026.12.28.1127"
+version: "2026.12.28.1326"
 slug: finanzasapp
 arch:
   - amd64
