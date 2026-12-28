@@ -1,0 +1,31 @@
+name: FinanzasApp
+description: Finanzas personales de la familia
+version: "2026.12.28.1127"
+slug: finanzasapp
+arch:
+  - amd64
+startup: application
+boot: auto
+backup: cold
+timeout: 30
+map:
+  # Carpeta del complemento (/config): clave del banco, importación y exportación de datos.
+  - type: app_config
+    read_only: false
+options:
+  domain: null
+schema:
+  domain: "match(^([a-z0-9]([a-z0-9-]*[a-z0-9])?\\.)+[a-z]{2,}$)"
+  initial_user: "str?"
+  initial_password: "password?"
+  enable_banking_app_id: "str?"
+  google_drive_client_id: "str?"
+  google_drive_api_key: "str?"
+  google_drive_app_id: "str?"
+  push_public_key: "str?"
+  push_private_key: "password?"
+  push_subject: "str?"
+  attachments_encryption_key: "password?"
+  attachments_previous_keys: "password?"
+  export_data: "bool?"
+image: ghcr.io/dcapilla1991/finanzasapp
